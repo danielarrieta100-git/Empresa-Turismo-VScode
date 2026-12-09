@@ -3,3 +3,5 @@ Sitio con Bootstrap 5.3 (Local). Abrir index.html en el navegador.
 Usuario de prueba: admin / 1234
 Destinos destacados: Cartagena y San Andres
 Cambio realizado desde github
+ Temporada alta: diciembre
+Temporada alta: junio
